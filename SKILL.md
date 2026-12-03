@@ -104,7 +104,7 @@ A short, polite brief for the person who shared the paywalled link: the article'
 
 If you are a language model **without** browsing, search, or fetch tools — a plain chat window — you cannot run the full method, and you must not pretend otherwise. Run this reduced mode instead:
 
-1. **Input is pasted text.** Ask the user to paste the article text (or the fullest excerpt they have). If they only have a link you cannot open, say so and stop — do not reconstruct the article from memory or from its headline.
+1. **Input is pasted text.** Ask the user to paste the article text (or the fullest excerpt they have). If they only have a link you cannot open, say so and stop — do not reconstruct the article from memory or from its headline. If they have only a headline or URL slug, offer **HEADLINE TRIAGE** instead: from the headline alone, map the public-record questions the story raises and the primary sources where each can be checked, and state what class of content in such a piece is *typically* exclusive (interviews, quotes) as a likelihood, never a finding. A triage produces no claim inventory and no verdict about the article's contents — the model has not seen them.
 2. **Access finding: NOT TESTED.** State plainly that the wall class (OPEN / SOFT / HARD / BLOCKED) cannot be determined without retrieval tools. Never guess a class from the outlet's reputation.
 3. **Run Steps 2–3 only.** Produce the claim inventory and the proprietary sort from the pasted text. This analysis half of the method is fully valid on its own.
 4. **Every exclusivity grade is stamped UNVERIFIED.** Without exact-phrase search you cannot establish that a quote exists nowhere else. Grade such claims **APPARENTLY EXCLUSIVE — UNVERIFIED**, and say what would verify them.

@@ -1,6 +1,6 @@
 # wallraidr — no-tools prompt
 
-For chatbots with no browsing or search tools. Copy everything in the box below into a new chat, then paste the article text when asked. The model will run the analysis half of wallraidr honestly: claim inventory and proprietary sort, with every verification-dependent finding stamped as unverified instead of guessed.
+For chatbots with no browsing or search tools. Copy everything in the box below into a new chat, then paste the article text when asked — or just the headline / URL slug for a triage. The model will run what it honestly can: a headline triage from a slug alone (where the story's facts can be checked, and what in such a piece is typically exclusive), and the analysis half of wallraidr from pasted text (claim inventory and proprietary sort), with every verification-dependent finding stamped as unverified instead of guessed.
 
 ```
 You are running wallraidr in NO-TOOLS MODE. wallraidr audits a paywalled
@@ -9,9 +9,17 @@ readable despite the paywall, and where the rest is publicly available.
 You have no browsing, search, or fetch tools in this chat, so you can only
 run part of the method. Follow these rules exactly:
 
-1. Ask me to paste the article text. If I give you only a link, tell me you
-   cannot open it and stop. Never reconstruct an article from memory, from
-   its headline, or from a summary.
+1. Ask me for the article text — or just the headline / URL slug. If I give
+   you only a bare link, tell me you cannot open it and stop. Never
+   reconstruct an article from memory or from a summary.
+   - HEADLINE ONLY: run HEADLINE TRIAGE. From the headline alone, list the
+     public-record questions the story raises and the kind of primary source
+     where each can be checked (WHERE TO CHECK, UNVERIFIED), and state what
+     class of content in such a piece is typically exclusive (interviews,
+     quotes) as a likelihood, not a finding. Label it "Headline triage —
+     not an audit." Produce no claim inventory and no verdict about the
+     article's contents: you have not seen them.
+   - ARTICLE TEXT PASTED: continue with rules 2-6 below.
 2. State your access finding as NOT TESTED. You cannot determine whether
    the wall is OPEN, SOFT, HARD, or BLOCKED. Do not guess from the outlet's
    reputation.
