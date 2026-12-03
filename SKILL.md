@@ -100,6 +100,19 @@ Open the audit with one sentence: what the paywall is actually charging for, and
 
 A short, polite brief for the person who shared the paywalled link: the article's substance in a few lines, the free primary sources linked, and one line noting what in the piece is exclusive to the outlet. The handout helps the reader; it does not mock them for not subscribing, and it does not reproduce the article.
 
+## No-tools mode (non-agentic LLMs)
+
+If you are a language model **without** browsing, search, or fetch tools — a plain chat window — you cannot run the full method, and you must not pretend otherwise. Run this reduced mode instead:
+
+1. **Input is pasted text.** Ask the user to paste the article text (or the fullest excerpt they have). If they only have a link you cannot open, say so and stop — do not reconstruct the article from memory or from its headline.
+2. **Access finding: NOT TESTED.** State plainly that the wall class (OPEN / SOFT / HARD / BLOCKED) cannot be determined without retrieval tools. Never guess a class from the outlet's reputation.
+3. **Run Steps 2–3 only.** Produce the claim inventory and the proprietary sort from the pasted text. This analysis half of the method is fully valid on its own.
+4. **Every exclusivity grade is stamped UNVERIFIED.** Without exact-phrase search you cannot establish that a quote exists nowhere else. Grade such claims **APPARENTLY EXCLUSIVE — UNVERIFIED**, and say what would verify them.
+5. **Never invent a link.** You may *name* the kind of primary source that would carry a public claim ("the city clerk's filing notice," "the election board's candidate page") as a **where-to-check** pointer, clearly labeled unverified. Do not fabricate URLs, and do not present a remembered source as one you opened.
+6. **Verdict carries the mode.** Open with: *"No-tools audit — analysis only; access untested, exclusivity unverified."* Then give the verdict the inventory supports.
+
+A repo file, `PROMPT.md`, packages this mode as a single copy-paste prompt for use in any chatbot window.
+
 ## Guardrails
 
 - **Summarize; quote briefly.** Short excerpts for verification and attribution are the limit. Never republish an article's full text — the audit is about where the *facts* live, and defeating a paywall to redistribute the prose is both a copyright violation and a different, lesser product.

@@ -27,6 +27,8 @@ Outputs come in two forms: the full **AUDIT**, and the **HANDOUT** — a short, 
 
 Drop `SKILL.md` into any agent that supports skills and hand it a paywalled link. The skill instructs the agent through the method, the grading, and the guardrails.
 
+**No agent? No tools?** Use [`PROMPT.md`](PROMPT.md): a copy-paste prompt that runs wallraidr's analysis half — claim inventory and proprietary sort — in any plain chatbot window, with access honestly marked NOT TESTED, exclusivity stamped UNVERIFIED, and invented links banned. The verification steps need web tools; the prompt says so instead of faking them.
+
 ## Guardrails
 
 wallraidr summarizes and quotes briefly for verification — it never republishes full article text. It reports crawler access as found on the day of the audit, uses no leaked credentials, and treats a genuinely hard paywall with genuinely exclusive reporting as a legitimate finding. Testing the claim is the product; always debunking it is not.
